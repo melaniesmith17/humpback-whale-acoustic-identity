@@ -4,4 +4,4 @@ Repository for research article "Using machine learning to assess acoustic ident
 
 Code was heavily modified from https://github.com/avokloti/narw-acoustic-identification (Tolkova et al. 2026). 
 
-All code was created with baleen whales in mind. All Jupyter notebooks have cell outputs saved and shown. Data is available by email request. Please contact Melanie Smith at msmit196@syr.edu and cc Susan Parks at sparks@syr.edu.
+All code was created with baleen whales in mind. All Jupyter notebooks have cell outputs saved and shown. All audio data is available by email request. Please contact Melanie Smith at msmit196@syr.edu and cc Susan Parks at sparks@syr.edu.
